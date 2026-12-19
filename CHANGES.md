@@ -6,6 +6,8 @@ Changes
 
 ### Rolling release
 
+* 2026-12-19 - Tests: Install tool_imagepicker in Github actions, just like Boost Union does, to run the Boost Union Behat scenarios which need this companion plugin completely
+* 2026-12-19 - Tests: Set THEME_DESIGNER_CACHE_LIFETIME to 0 in Github actions, just like Boost Union does, to make the flavour SCSS scenario in theme designer mode pass
 * 2026-06-14 - Tests: Support Behat scenarios which reference 'Boost Union' directly as string
 * 2026-06-13 - Update moodle-plugin-ci.yml to match Boost Union's state
 * 2026-01-03 - Add example branch which shows how to modify a mustache template from Boost Union.
