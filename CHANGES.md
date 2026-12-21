@@ -6,6 +6,7 @@ Changes
 
 ### Rolling release
 
+* 2026-12-21 - Cleanup: Remove Boost Union Child's own locallib.php, as Boost Union does not use a locallib.php anymore and moved all of its functions into autoloaded classes. If you need local functions in your child theme, please add them as autoloaded classes as well. Raise the dependency of Boost Union to the release which brings this change likewise (see moodle-an-hochschulen/moodle-theme_boost_union#1231).
 * 2026-12-20 - Cleanup: Do not include Boost Union's locallib.php in settings.php anymore, as this file is empty since Boost Union 5.3 and Boost Union Child did not use any function from it (see moodle-an-hochschulen/moodle-theme_boost_union#1231).
 * 2026-12-19 - Tests: Run the Github actions workflow every Monday on a schedule, in addition to the runs on pushes and pull requests
 * 2026-12-19 - Tests: Install tool_imagepicker in Github actions, just like Boost Union does, to run the Boost Union Behat scenarios which need this companion plugin completely
